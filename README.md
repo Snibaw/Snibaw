@@ -19,12 +19,12 @@ Mines Saint-Étienne engineering graduate, open to positions in **Switzerland an
 
 | Project | What it is | Tech | Play |
 | --- | --- | --- | --- |
+| [RMTH](https://github.com/Snibaw/RMTH) | Family memory book app | Flutter, Supabase | [Web](https://rmth.pages.dev/) |
 | [Save The Color](https://github.com/Snibaw/UniJam) | Game jam platformer, **jury prize** | Unity, C# | [itch.io](https://szakon.itch.io/color) |
 | [Realities](https://github.com/Snibaw/GameJam-28-08-2023) | 24-hour game jam, **winning game** | Unity, C# | [itch.io](https://snibaw.itch.io/realities) |
 | [Tank Madness](https://github.com/Snibaw/Game-Tank) | 2D tank game with AI enemies | Unity, C# | [Google Play](https://play.google.com/store/apps/details?id=com.Snibaw.TankMadness) |
 | [Astro-Shift](https://github.com/Snibaw/AstroShift-URP) | Mobile endless runner | Unity 6, URP | [itch.io](https://snibaw.itch.io/astro-shift) |
 | [Paint War](https://github.com/Snibaw/Paint-War-Project-OpenGL) | 3D multiplayer paint battle, GPU physics | C++, OpenGL | Source |
-| [RMTH](https://github.com/Snibaw/RMTH) | Family memory book app | Flutter, Supabase | Android |
 
 ## Find me
 
