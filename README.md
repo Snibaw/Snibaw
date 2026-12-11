@@ -1,4 +1,4 @@
-# Hi, I'm Romain 👋
+# Hi, I'm Romain
 
 **Software engineer (C# / C++ / .NET)** by day, **game developer** at heart.
 Mines Saint-Étienne engineering graduate, open to positions in **Switzerland and France**.
